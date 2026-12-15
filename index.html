@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viajes All USA</title>
+<meta name="claude:search" content="Página de un taxi en Dallas que ofrece viajes a todo Estados Unidos. Muestra la van, un video y un botón para pedir el viaje por WhatsApp. En español e inglés.">
+<style>
+:root{--bg:#14385f;--card:#fff;--ink:#10243c;--sign:#146a2d;--taxi:#ffd800;--on:#fff}
+body{margin:0;background:var(--bg);color:var(--on);font:18px/1.5 system-ui,Roboto,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 130px;display:flex;flex-direction:column;gap:18px}
+h1{margin:0;font-size:2.3rem;line-height:1.05;color:var(--taxi)}p{margin:0}
+img,video{width:100%;border-radius:12px;display:block}
+.sign{background:var(--sign);border:3px solid #fff;border-radius:12px;padding:14px 16px}
+.sign b{display:block}
+.tel{font-size:2rem;font-weight:800;text-align:center;letter-spacing:.02em}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--card)}
+.btn{display:block;max-width:640px;margin:0 auto;background:var(--sign);color:#fff;text-align:center;text-decoration:none;font-weight:800;font-size:1.25rem;padding:16px;border-radius:12px}
+.btn:focus-visible{outline:4px solid var(--taxi)}
+</style></head><body><main>
+<div><h1>Viajes desde Dallas a todo USA</h1><p>Dallas to anywhere in the USA</p></div>
+<img src="van.jpg" alt="Van Toyota gris con letrero TAXI 24/7, ALL USA y el teléfono 214.518.1049">
+<div class="sign"><b>Van amplia para familia y equipaje. Aeropuertos y viajes largos. Taxi 24/7.</b>Roomy minivan for families and luggage. Airport and long-distance rides.</div>
+<video src="video.mp4" poster="poster.jpg" controls autoplay muted loop playsinline></video>
+<div class="sign"><b>Para pedir, manda: de dónde sales, a dónde vas y la fecha.</b>Send us your pickup, destination and date.</div>
+<p class="tel">214.518.1049</p>
+</main>
+<div class="bar"><a class="btn" href="https://wa.me/12145181049?text=Hola%2C%20quiero%20un%20viaje.%20Salgo%20de%3A%20%20Voy%20a%3A%20%20Fecha%3A" target="_blank" rel="noopener">Pedir viaje por WhatsApp</a></div>
+</body></html>
